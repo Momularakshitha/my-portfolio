@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header, footer {
+  background: lightpink;
+  color: darkred;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav li {
+  display: inline;
+  margin: 0 1rem;
+}
+
+section, aside {
+  padding: 1rem;
+}
+
+button {
+  background: #pink;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: rgb(0, 139, 63);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+main {
+  animation: fadeIn 1s ease-in;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav li {
+    display: block;
+    margin: 0.5rem 0;
+  }
+}
